@@ -39,7 +39,6 @@ I’m a full-stack developer who enjoys bringing ideas to life — from thoughtf
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=aishaa10&show_icons=true&hide_rank=true&bg_color=FFF8F2&title_color=49364F&text_color=6E5D72&icon_color=D58FA8&hide_border=true" width="49%" alt="GitHub statistics">
 
 <sub>Curious by nature. Building as I go.</sub>
 
