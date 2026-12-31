@@ -1,74 +1,18 @@
-# Hey there! I'm Aisha 👋
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Aisha Tijani, full-stack developer and computer science graduate"></p>
 
-### Full-Stack Developer | Computer Science Graduate
+### Selected work
 
-I'm a Computer Science graduate and Full-Stack Developer passionate about building practical, user-focused applications.
+<p align="center">
+<a href="https://aisha-portfolio-murex.vercel.app/atelier.html"><img src="assets/atelier.svg" width="49%" alt="Atelier, full-stack e-commerce app"></a>
+<a href="https://aisha-portfolio-murex.vercel.app/sage-lms.html"><img src="assets/sage.svg" width="49%" alt="SAGE LMS, learning platform internship"></a>
+<a href="https://aisha-portfolio-murex.vercel.app/hedgenest.html"><img src="assets/hedgenest.svg" width="49%" alt="HedgeNest, collaborative frontend work"></a>
+<a href="https://aisha-portfolio-murex.vercel.app/brain-cancer-classification.html"><img src="assets/mri.svg" width="49%" alt="Brain MRI classification with CNN-LSTM"></a>
+</p>
 
-I enjoy working across the frontend and backend, developing responsive interfaces, building APIs, managing databases, and turning ideas into functional digital experiences.
+### Toolbox
 
----
+<img src="assets/stack.svg" width="100%" alt="TypeScript, React, Tailwind, Node.js, Express, MongoDB, PostgreSQL, Prisma, Git, GitHub, Postman, Figma">
 
-## ✨ Tech Stack
+### Say hello
 
-### Languages
-[![My Languages](https://skillicons.dev/icons?i=js,python,html,css)](https://skillicons.dev)
-
-### Frameworks & Libraries
-[![Frameworks](https://skillicons.dev/icons?i=react,nodejs,express,bootstrap)](https://skillicons.dev)
-
-### Databases & Tools
-[![Tools](https://skillicons.dev/icons?i=mongodb,git,github,vscode,postman)](https://skillicons.dev)
-
----
-
-## 💻 What I Do
-
-- **Frontend Development:** Building responsive and interactive user interfaces.
-- **Backend Development:** Developing server-side applications, APIs and database integrations.
-- **Full-Stack Development:** Connecting frontend experiences with reliable backend functionality.
-- **Problem Solving:** Exploring technical solutions and continuously improving my development skills.
-
----
-
-## 🚀 Selected Projects
-
-| Project | Description |
-|---|---|
-| [Atelier](https://github.com/aishaa10/e-commerce_dashboard) | A React-based e-commerce dashboard project. |
-| [Potato Disease Classification](https://github.com/aishaa10/potato-disease-classification) | A machine learning classification project. |
-| [GUI Calculator](https://github.com/aishaa10/gui-calculator) | A Python graphical calculator project. |
-
-[Explore more of my repositories →](https://github.com/aishaa10?tab=repositories)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aishaa10&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aishaa10&layout=compact&hide_border=true&theme=default)
-
----
-
-## 🤍 Let's Connect
-
-I'm open to opportunities, collaborations and meaningful conversations around technology and software development.
-
-📧 **Email:** [aishatejay@gmail.com](mailto:aishatejay@gmail.com)
-
-💻 **GitHub:** [@aishaa10](https://github.com/aishaa10)
-
-<!--
-**aishaa10/aishaa10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://aisha-portfolio-murex.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tijani-aisha/) · [Email](mailto:aishatejay@gmail.com)
